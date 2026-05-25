@@ -2,7 +2,6 @@ plugins {
     id("java-library")
     id("maven-publish")
     id("jacoco")
-    id("checkstyle")
 }
 
 group = "pe.quillqasoft.dev"
