@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"pe.quillqasoft.dev.commons.pagination","l":"PageQuery"},{"p":"pe.quillqasoft.dev.commons.pagination","l":"PageResult"}];updateSearchResults();
