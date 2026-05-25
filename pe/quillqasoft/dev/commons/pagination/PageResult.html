@@ -89,9 +89,21 @@ loadScripts(document, 'script');</script>
 </div>
 </div>
 <section class="class-description" id="class-description">
+<dl class="notes">
+<dt>Type Parameters:</dt>
+<dd><code>T</code> - the type of elements in the paginated collection.</dd>
+<dt>Record Components:</dt>
+<dd><code><span id="param-content">content</span></code> - the list of items on the current page.</dd>
+<dd><code><span id="param-currentPage">currentPage</span></code> - the current page number.</dd>
+<dd><code><span id="param-pageSize">pageSize</span></code> - the number of items per page.</dd>
+<dd><code><span id="param-totalElements">totalElements</span></code> - the total number of items available across all pages.</dd>
+<dd><code><span id="param-totalPages">totalPages</span></code> - the total number of pages available.</dd>
+<dd><code><span id="param-hasNext">hasNext</span></code> - true if there is a next page, false otherwise.</dd>
+</dl>
 <hr>
 <div class="type-signature"><span class="modifiers">public record </span><span class="element-name type-name-label">PageResult&lt;T&gt;</span>(<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="PageResult.html" title="type parameter in PageResult">T</a>&gt;&nbsp;content, int&nbsp;currentPage, int&nbsp;pageSize, long&nbsp;totalElements, int&nbsp;totalPages, boolean&nbsp;hasNext)
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Record.html" title="class or interface in java.lang" class="external-link">Record</a></span></div>
+<div class="block">Represents the result of a paginated query.</div>
 </section>
 <section class="summary">
 <ul class="summary-list">
@@ -129,12 +141,12 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="PageResult.html" title="type parameter in PageResult">T</a>&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#content()" class="member-name-link">content</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>content</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-content"><code>content</code></a> record component.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#currentPage()" class="member-name-link">currentPage</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>currentPage</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-currentPage"><code>currentPage</code></a> record component.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#equals(java.lang.Object)" class="member-name-link">equals</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;o)</code></div>
@@ -149,12 +161,12 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#hasNext()" class="member-name-link">hasNext</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>hasNext</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-hasNext"><code>hasNext</code></a> record component.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#pageSize()" class="member-name-link">pageSize</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>pageSize</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-pageSize"><code>pageSize</code></a> record component.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#toString()" class="member-name-link">toString</a>()</code></div>
@@ -164,12 +176,12 @@ loadScripts(document, 'script');</script>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>long</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#totalElements()" class="member-name-link">totalElements</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>totalElements</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-totalElements"><code>totalElements</code></a> record component.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#totalPages()" class="member-name-link">totalPages</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>totalPages</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-totalPages"><code>totalPages</code></a> record component.</div>
 </div>
 </div>
 </div>
@@ -200,12 +212,12 @@ loadScripts(document, 'script');</script>
 <div class="block">Creates an instance of a <code>PageResult</code> record class.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>content</code> - the value for the <code>content</code> record component</dd>
-<dd><code>currentPage</code> - the value for the <code>currentPage</code> record component</dd>
-<dd><code>pageSize</code> - the value for the <code>pageSize</code> record component</dd>
-<dd><code>totalElements</code> - the value for the <code>totalElements</code> record component</dd>
-<dd><code>totalPages</code> - the value for the <code>totalPages</code> record component</dd>
-<dd><code>hasNext</code> - the value for the <code>hasNext</code> record component</dd>
+<dd><code>content</code> - the value for the <a href="#param-content"><code>content</code></a> record component</dd>
+<dd><code>currentPage</code> - the value for the <a href="#param-currentPage"><code>currentPage</code></a> record component</dd>
+<dd><code>pageSize</code> - the value for the <a href="#param-pageSize"><code>pageSize</code></a> record component</dd>
+<dd><code>totalElements</code> - the value for the <a href="#param-totalElements"><code>totalElements</code></a> record component</dd>
+<dd><code>totalPages</code> - the value for the <a href="#param-totalPages"><code>totalPages</code></a> record component</dd>
+<dd><code>hasNext</code> - the value for the <a href="#param-hasNext"><code>hasNext</code></a> record component</dd>
 </dl>
 </section>
 </li>
@@ -262,10 +274,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="content()">
 <h3>content</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="PageResult.html" title="type parameter in PageResult">T</a>&gt;</span>&nbsp;<span class="element-name">content</span>()</div>
-<div class="block">Returns the value of the <code>content</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-content"><code>content</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>content</code> record component</dd>
+<dd>the value of the <a href="#param-content"><code>content</code></a> record component</dd>
 </dl>
 </section>
 </li>
@@ -273,10 +285,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="currentPage()">
 <h3>currentPage</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">currentPage</span>()</div>
-<div class="block">Returns the value of the <code>currentPage</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-currentPage"><code>currentPage</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>currentPage</code> record component</dd>
+<dd>the value of the <a href="#param-currentPage"><code>currentPage</code></a> record component</dd>
 </dl>
 </section>
 </li>
@@ -284,10 +296,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="pageSize()">
 <h3>pageSize</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">pageSize</span>()</div>
-<div class="block">Returns the value of the <code>pageSize</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-pageSize"><code>pageSize</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>pageSize</code> record component</dd>
+<dd>the value of the <a href="#param-pageSize"><code>pageSize</code></a> record component</dd>
 </dl>
 </section>
 </li>
@@ -295,10 +307,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="totalElements()">
 <h3>totalElements</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">long</span>&nbsp;<span class="element-name">totalElements</span>()</div>
-<div class="block">Returns the value of the <code>totalElements</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-totalElements"><code>totalElements</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>totalElements</code> record component</dd>
+<dd>the value of the <a href="#param-totalElements"><code>totalElements</code></a> record component</dd>
 </dl>
 </section>
 </li>
@@ -306,10 +318,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="totalPages()">
 <h3>totalPages</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">totalPages</span>()</div>
-<div class="block">Returns the value of the <code>totalPages</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-totalPages"><code>totalPages</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>totalPages</code> record component</dd>
+<dd>the value of the <a href="#param-totalPages"><code>totalPages</code></a> record component</dd>
 </dl>
 </section>
 </li>
@@ -317,10 +329,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="hasNext()">
 <h3>hasNext</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">hasNext</span>()</div>
-<div class="block">Returns the value of the <code>hasNext</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-hasNext"><code>hasNext</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>hasNext</code> record component</dd>
+<dd>the value of the <a href="#param-hasNext"><code>hasNext</code></a> record component</dd>
 </dl>
 </section>
 </li>

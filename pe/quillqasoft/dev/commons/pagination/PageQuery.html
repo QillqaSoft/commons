@@ -89,9 +89,17 @@ loadScripts(document, 'script');</script>
 </div>
 </div>
 <section class="class-description" id="class-description">
+<dl class="notes">
+<dt>Record Components:</dt>
+<dd><code><span id="param-page">page</span></code> - the page number to retrieve.</dd>
+<dd><code><span id="param-size">size</span></code> - the number of items per page.</dd>
+<dd><code><span id="param-sortColumn">sortColumn</span></code> - the column to sort by.</dd>
+<dd><code><span id="param-sortDirection">sortDirection</span></code> - the direction to sort by (e.g., "asc" or "desc").</dd>
+</dl>
 <hr>
 <div class="type-signature"><span class="modifiers">public record </span><span class="element-name type-name-label">PageQuery</span>(int&nbsp;page, int&nbsp;size, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;sortColumn, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;sortDirection)
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Record.html" title="class or interface in java.lang" class="external-link">Record</a></span></div>
+<div class="block">Represents a query for a paginated collection.</div>
 </section>
 <section class="summary">
 <ul class="summary-list">
@@ -137,22 +145,22 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#page()" class="member-name-link">page</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>page</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-page"><code>page</code></a> record component.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#size()" class="member-name-link">size</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>size</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-size"><code>size</code></a> record component.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#sortColumn()" class="member-name-link">sortColumn</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>sortColumn</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-sortColumn"><code>sortColumn</code></a> record component.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#sortDirection()" class="member-name-link">sortDirection</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>sortDirection</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-sortDirection"><code>sortDirection</code></a> record component.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#toString()" class="member-name-link">toString</a>()</code></div>
@@ -186,10 +194,10 @@ loadScripts(document, 'script');</script>
 <div class="block">Creates an instance of a <code>PageQuery</code> record class.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>page</code> - the value for the <code>page</code> record component</dd>
-<dd><code>size</code> - the value for the <code>size</code> record component</dd>
-<dd><code>sortColumn</code> - the value for the <code>sortColumn</code> record component</dd>
-<dd><code>sortDirection</code> - the value for the <code>sortDirection</code> record component</dd>
+<dd><code>page</code> - the value for the <a href="#param-page"><code>page</code></a> record component</dd>
+<dd><code>size</code> - the value for the <a href="#param-size"><code>size</code></a> record component</dd>
+<dd><code>sortColumn</code> - the value for the <a href="#param-sortColumn"><code>sortColumn</code></a> record component</dd>
+<dd><code>sortDirection</code> - the value for the <a href="#param-sortDirection"><code>sortDirection</code></a> record component</dd>
 </dl>
 </section>
 </li>
@@ -246,10 +254,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="page()">
 <h3>page</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">page</span>()</div>
-<div class="block">Returns the value of the <code>page</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-page"><code>page</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>page</code> record component</dd>
+<dd>the value of the <a href="#param-page"><code>page</code></a> record component</dd>
 </dl>
 </section>
 </li>
@@ -257,10 +265,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="size()">
 <h3>size</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">size</span>()</div>
-<div class="block">Returns the value of the <code>size</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-size"><code>size</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>size</code> record component</dd>
+<dd>the value of the <a href="#param-size"><code>size</code></a> record component</dd>
 </dl>
 </section>
 </li>
@@ -268,10 +276,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="sortColumn()">
 <h3>sortColumn</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">sortColumn</span>()</div>
-<div class="block">Returns the value of the <code>sortColumn</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-sortColumn"><code>sortColumn</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>sortColumn</code> record component</dd>
+<dd>the value of the <a href="#param-sortColumn"><code>sortColumn</code></a> record component</dd>
 </dl>
 </section>
 </li>
@@ -279,10 +287,10 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="sortDirection()">
 <h3>sortDirection</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">sortDirection</span>()</div>
-<div class="block">Returns the value of the <code>sortDirection</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-sortDirection"><code>sortDirection</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>sortDirection</code> record component</dd>
+<dd>the value of the <a href="#param-sortDirection"><code>sortDirection</code></a> record component</dd>
 </dl>
 </section>
 </li>
